@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState } from "react";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -10,8 +10,18 @@ export default function Navbar() {
           {/* Logo */}
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 bg-primary-600 rounded-lg flex items-center justify-center">
-              <svg className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+              <svg
+                className="w-5 h-5 text-white"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
+                />
               </svg>
             </div>
             <span className="text-xl font-bold text-gray-900">Noteit</span>
@@ -19,7 +29,7 @@ export default function Navbar() {
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8">
-            {['Features', 'Pricing', 'About', 'Blog'].map((item) => (
+            {["Features", "Pricing", "About", "Blog"].map((item) => (
               <a
                 key={item}
                 href={`#${item.toLowerCase()}`}
@@ -32,8 +42,15 @@ export default function Navbar() {
 
           {/* CTA */}
           <div className="hidden md:flex items-center gap-3">
-            <a href="#" className="text-gray-600 hover:text-primary-600 font-medium transition-colors">Log in</a>
-            <a href="#" className="btn-primary text-sm px-5 py-2.5">Get Started</a>
+            <a
+              href="#"
+              className="text-gray-600 hover:text-primary-600 font-medium transition-colors"
+            >
+              Log in
+            </a>
+            <a href="#" className="btn-primary text-sm px-5 py-2.5">
+              Get Started
+            </a>
           </div>
 
           {/* Mobile menu button */}
@@ -43,12 +60,32 @@ export default function Navbar() {
             aria-label="Toggle menu"
           >
             {menuOpen ? (
-              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              <svg
+                className="w-6 h-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M6 18L18 6M6 6l12 12"
+                />
               </svg>
             ) : (
-              <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              <svg
+                className="w-6 h-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
               </svg>
             )}
           </button>
@@ -58,7 +95,7 @@ export default function Navbar() {
       {/* Mobile Menu */}
       {menuOpen && (
         <div className="md:hidden bg-white border-t border-gray-100 px-4 py-4 space-y-3">
-          {['Features', 'Pricing', 'About', 'Blog'].map((item) => (
+          {["Features", "Pricing", "About", "Blog"].map((item) => (
             <a
               key={item}
               href={`#${item.toLowerCase()}`}
@@ -69,8 +106,12 @@ export default function Navbar() {
             </a>
           ))}
           <div className="pt-3 border-t border-gray-100 flex flex-col gap-3">
-            <a href="#" className="text-center text-gray-700 font-medium py-2">Log in</a>
-            <a href="#" className="btn-primary text-center text-sm">Get Started</a>
+            <a href="#" className="text-center text-gray-700 font-medium py-2">
+              Log in
+            </a>
+            <a href="#" className="btn-primary text-center text-sm">
+              Get Started
+            </a>
           </div>
         </div>
       )}

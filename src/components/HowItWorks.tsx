@@ -1,11 +1,22 @@
 const steps = [
   {
-    number: '01',
-    title: 'Create',
-    description: 'Start a new note in seconds. Type freely or use templates to structure your thoughts exactly how you want.',
+    number: "01",
+    title: "Create",
+    description:
+      "Start a new note in seconds. Type freely or use templates to structure your thoughts exactly how you want.",
     icon: (
-      <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={2}
+          d="M12 4v16m8-8H4"
+        />
       </svg>
     ),
     illustration: (
@@ -29,25 +40,39 @@ const steps = [
     ),
   },
   {
-    number: '02',
-    title: 'Organize',
-    description: 'Tag, categorize, and connect your notes. Build a personal knowledge base that grows with you.',
+    number: "02",
+    title: "Organize",
+    description:
+      "Tag, categorize, and connect your notes. Build a personal knowledge base that grows with you.",
     icon: (
-      <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={2}
+          d="M4 6h16M4 10h16M4 14h16M4 18h16"
+        />
       </svg>
     ),
     illustration: (
       <div className="bg-white rounded-2xl shadow-lg border border-gray-100 p-4 w-full max-w-xs mx-auto">
         <div className="space-y-2">
           {[
-            { label: '📁 Work', active: true },
-            { label: '  📄 Meeting Notes', active: false },
-            { label: '  📄 Project Plan', active: false },
-            { label: '📁 Personal', active: false },
-            { label: '  📄 Ideas', active: false },
+            { label: "📁 Work", active: true },
+            { label: "  📄 Meeting Notes", active: false },
+            { label: "  📄 Project Plan", active: false },
+            { label: "📁 Personal", active: false },
+            { label: "  📄 Ideas", active: false },
           ].map((item, i) => (
-            <div key={i} className={`flex items-center gap-2 px-2 py-1.5 rounded-lg text-xs ${item.active ? 'bg-primary-50 text-primary-700 font-semibold' : 'text-gray-600'}`}>
+            <div
+              key={i}
+              className={`flex items-center gap-2 px-2 py-1.5 rounded-lg text-xs ${item.active ? "bg-primary-50 text-primary-700 font-semibold" : "text-gray-600"}`}
+            >
               <span>{item.label}</span>
             </div>
           ))}
@@ -56,12 +81,23 @@ const steps = [
     ),
   },
   {
-    number: '03',
-    title: 'Access Anywhere',
-    description: 'Your notes sync instantly across web, iOS, and Android. Access your knowledge from any device, any time.',
+    number: "03",
+    title: "Access Anywhere",
+    description:
+      "Your notes sync instantly across web, iOS, and Android. Access your knowledge from any device, any time.",
     icon: (
-      <svg className="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+      <svg
+        className="w-8 h-8"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={2}
+          d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+        />
       </svg>
     ),
     illustration: (
@@ -105,10 +141,15 @@ export default function HowItWorks() {
     <section className="py-20 lg:py-28 bg-gradient-to-br from-slate-900 via-primary-900 to-slate-900 text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <span className="inline-block bg-white/10 text-primary-300 font-semibold text-sm px-4 py-1.5 rounded-full mb-4">How It Works</span>
-          <h2 className="text-3xl md:text-4xl font-bold text-white text-center">Start in 3 Simple Steps</h2>
+          <span className="inline-block bg-white/10 text-primary-300 font-semibold text-sm px-4 py-1.5 rounded-full mb-4">
+            How It Works
+          </span>
+          <h2 className="text-3xl md:text-4xl font-bold text-white text-center">
+            Start in 3 Simple Steps
+          </h2>
           <p className="mt-4 text-lg text-gray-300 text-center max-w-2xl mx-auto">
-            Getting started with Noteit takes less than a minute. No setup, no complexity.
+            Getting started with Noteit takes less than a minute. No setup, no
+            complexity.
           </p>
         </div>
 
@@ -129,13 +170,15 @@ export default function HowItWorks() {
                   {step.icon}
                 </div>
 
-                <h3 className="text-xl font-bold text-white mb-3">{step.title}</h3>
-                <p className="text-gray-300 leading-relaxed mb-6 text-sm">{step.description}</p>
+                <h3 className="text-xl font-bold text-white mb-3">
+                  {step.title}
+                </h3>
+                <p className="text-gray-300 leading-relaxed mb-6 text-sm">
+                  {step.description}
+                </p>
 
                 {/* Illustration */}
-                <div className="mt-4">
-                  {step.illustration}
-                </div>
+                <div className="mt-4">{step.illustration}</div>
               </div>
             </div>
           ))}
