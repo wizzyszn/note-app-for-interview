@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "npx prettier --write . --ignore-unknown",
+        "timeout": 15,
+        "description": "Auto-format all changed files with Prettier after any agent edit"
+      }
+    ]
+  }
+}
